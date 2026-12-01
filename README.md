@@ -3,6 +3,7 @@
 A credit risk assessment tool that predicts the probability of loan default using a gradient-boosted (XGBoost) model, wrapped in an interactive Streamlit dashboard.
 
 **Live app:** https://crediguard-ai.streamlit.app/
+
 ![CrediGuard screenshot](screenshot.png)
 
 ## What it does
